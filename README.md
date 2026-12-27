@@ -1,25 +1,28 @@
-# Hi there, I'm Yaroslav! 👋
+# Iaroslav Mitrofanov
 
-I'm a **Web Developer** passionate about building clean, scalable, and user-centric web applications. I love turning complex problems into elegant, functional code.
+**AI Engineer | Python, AI Agents, Chatbots**
 
-### 🛠 Tech Stack
+I build chatbots and AI agents in Python. Based in Buenos Aires, Argentina.
 
-**Frontend**
-- ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) 
-- ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) 
-- ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) 
-- ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-- ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+## Skills
 
+- **Languages:** Python, JavaScript, HTML, CSS
+- **AI:** AI agents, chatbots, AI-assisted development
 
----
+## Projects
 
-### 🚀 What I'm working on
-- 🔭 I’m currently focused on mastering full-stack architectures with **Next.js** and **TypeScript**.
-- 🌱 I’m constantly learning new patterns to improve performance and accessibility.
-- 👯 I’m open to collaborating on interesting Open Source projects.
+- **AI Agent for Private Chefs:** an AI agent that supports the work of a private chef
+- **Chatbots:** chatbots written in Python
+- **Browser Game:** a game built with JavaScript, HTML and CSS using an AI-assisted workflow
 
+## Currently learning
 
-### 📫 Let's Connect!
-- **LinkedIn:** [https://www.linkedin.com/feed/]
+- OpenAI and Anthropic SDKs, tool calling
+- FastAPI, Pydantic
+- LangGraph
+- Retrieval-augmented generation (RAG) with PostgreSQL and pgvector
+- pytest, LLM evaluation
 
+## Languages
+
+English (C1), Russian
